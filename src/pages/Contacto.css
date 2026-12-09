@@ -1,0 +1,87 @@
+/* Estilos generales de la página Contacto */
+
+/* Estilos de la clase .contacto */
+.contacto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Estilos de la clase .contacto_imagen */
+.contacto_imagen {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+  margin-bottom: 1.2rem;
+}
+
+/* Estilos de la etiqueta h2 dentro de .contacto */
+.contacto h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Estilos de la clase .contacto_datos */
+.contacto_datos {
+  list-style: none;
+  padding: 0;
+  font-size: 0.9rem;
+}
+
+/* Estilos de la etiqueta li dentro de .contacto_datos */
+.contacto_datos li {
+  margin-bottom: 0.35rem;
+}
+
+/* Estilos de la clase .formulario */
+.formulario {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+  border-top: 3px solid #f5c242;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+/* Estilos de la etiqueta label dentro de .formulario */
+.formulario label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.4rem;
+}
+
+/* Estilos de los campos del formulario */
+.formulario input,
+.formulario select,
+.formulario textarea {
+  font: inherit;
+  font-size: 0.9rem;
+  padding: 0.5rem 0.6rem;
+  border: 1px solid #cfd5e1;
+  border-radius: 4px;
+}
+
+/* Estilos de los campos del formulario al seleccionarlos */
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+  outline: 2px solid #2b8acb;
+  border-color: transparent;
+}
+
+/* Estilos de la clase .boton dentro de .formulario */
+.formulario .boton {
+  margin-top: 0.8rem;
+  align-self: flex-start;
+}
+
+/* Estilos para pantallas pequeñas (celulares) */
+@media (max-width: 700px) {
+  /* Estilos de la clase .contacto */
+  .contacto {
+    grid-template-columns: 1fr;
+  }
+}
