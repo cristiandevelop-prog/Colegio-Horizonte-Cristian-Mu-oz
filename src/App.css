@@ -1,0 +1,13 @@
+/* Estilos generales de App */
+
+/* Estilos de la clase .app */
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Estilos de la clase .app_contenido */
+.app_contenido {
+  flex: 1;
+}
