@@ -1,0 +1,41 @@
+/* Estilos generales de la página Programas */
+
+/* Estilos de la clase .programas_titulo */
+.programas_titulo {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+/* Estilos de la clase .programas */
+.programas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.1rem;
+}
+
+/* Estilos de la clase .programa */
+.programa {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+  overflow: hidden;
+}
+
+/* Estilos de la clase .programa_imagen */
+.programa_imagen {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+
+/* Estilos de la clase .programa_cuerpo */
+.programa_cuerpo {
+  padding: 0.9rem 1rem 1.1rem;
+  font-size: 0.85rem;
+}
+
+/* Estilos de la etiqueta h3 dentro de .programa_cuerpo */
+.programa_cuerpo h3 {
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
