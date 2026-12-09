@@ -1,0 +1,70 @@
+/* Estilos generales de la página Admisiones */
+
+/* Estilos de la clase .proceso */
+.proceso {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Estilos de la clase .proceso_imagen */
+.proceso_imagen {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+}
+
+/* Estilos de la etiqueta h2 dentro de .proceso */
+.proceso h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Estilos de la clase .proceso_pasos */
+.proceso_pasos {
+  font-size: 0.85rem;
+}
+
+/* Estilos de la clase .documentos */
+.documentos {
+  margin-top: 2rem;
+}
+
+/* Estilos de la etiqueta h2 dentro de .documentos */
+.documentos h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+}
+
+/* Estilos de la clase .documentos_tabla */
+.documentos_tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+}
+
+/* Estilos de la etiqueta th dentro de .documentos_tabla */
+.documentos_tabla th {
+  background-color: #173a73;
+  color: #ffffff;
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-right: 1px solid #ffffff;
+}
+
+/* Estilos de la etiqueta td dentro de .documentos_tabla */
+.documentos_tabla td {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e3e6ee;
+}
+
+/* Estilos para pantallas pequeñas (celulares) */
+@media (max-width: 700px) {
+  /* Estilos de la clase .proceso */
+  .proceso {
+    grid-template-columns: 1fr;
+  }
+}
