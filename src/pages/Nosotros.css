@@ -1,0 +1,59 @@
+/* Estilos generales de la página Nosotros */
+
+/* Estilos de la clase .historia */
+.historia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Estilos de la clase .historia_imagen */
+.historia_imagen {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+}
+
+/* Estilos de la etiqueta h2 dentro de .historia_texto */
+.historia_texto h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Estilos de la etiqueta p dentro de .historia_texto */
+.historia_texto p {
+  font-size: 0.9rem;
+}
+
+/* Estilos de la clase .identidad */
+.identidad {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Estilos de la clase .identidad_tarjeta */
+.identidad_tarjeta {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(16, 43, 87, 0.08);
+  padding: 1rem 1.1rem;
+  font-size: 0.85rem;
+}
+
+/* Estilos de la etiqueta h3 dentro de .identidad_tarjeta */
+.identidad_tarjeta h3 {
+  color: #2b8acb;
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+/* Estilos para pantallas pequeñas (celulares) */
+@media (max-width: 700px) {
+  /* Estilos de la clase .historia */
+  .historia {
+    grid-template-columns: 1fr;
+  }
+}
