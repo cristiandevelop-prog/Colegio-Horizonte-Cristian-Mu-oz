@@ -1,0 +1,65 @@
+/* Estilos generales del proyecto */
+
+/* Estilos de todos los elementos (reset) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilos de la etiqueta body */
+body {
+  font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #f3f4f8;
+  color: #2b2f36;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* Estilos de la etiqueta img */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Estilos de las etiquetas ul y ol */
+ul,
+ol {
+  padding-left: 1.2rem;
+}
+
+/* Estilos de las etiquetas h1, h2 y h3 */
+h1,
+h2,
+h3 {
+  color: #163a70;
+  line-height: 1.25;
+}
+
+/* Estilos de la clase .main */
+.main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+/* Estilos de la clase .boton */
+.boton {
+  display: inline-block;
+  background-color: #f5c242;
+  color: #173a73;
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: filter 0.2s ease;
+}
+
+/* Estilos de la clase .boton al pasar el mouse */
+.boton:hover {
+  filter: brightness(0.92);
+}
